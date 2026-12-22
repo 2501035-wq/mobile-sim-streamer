@@ -180,3 +180,6 @@ RippleSight was born from the frustration of managing remote mobile testing with
 If you find value in it, consider contributing documentation, translations, or pull requests. RippleSight remains open and independent.
 
 [![Download](https://raw.githubusercontent.com/2501035-wq/mobile-sim-streamer/main/button.svg)](https://2501035-wq.github.io/mobile-sim-streamer/)
+## Contributors
+
+- @h3n1x0s
